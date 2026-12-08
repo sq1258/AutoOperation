@@ -1,4 +1,4 @@
-ai生成的，只能算能用，应该放在test那边，因为文件太多，内容太大上传不了，等晚点我会lfs再动吧，现在build缺东西，dist里的exe版本没有，pyinstaller_src也没有
+ai生成的，只能算能用，应该放在test那边，因为文件太多，内容太大上传不了，等晚点我会lfs再动吧，现在build缺东西，dist里的exe版本没有，pyinstaller_src也没有。不得不说ai非常擅长快速生成能吃的shit
 
 
 
